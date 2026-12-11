@@ -1,13 +1,13 @@
-// Name Surname StudentID
+// Marija Kovaļova 241RWC028
 // Resources used: <every AI tool, website and book you used; details in comments where you used them>
 
 package main
 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
 const (
-	StudentName    = "Name"
-	StudentSurname = "Surname"
-	StudentID      = "StudentID"
+	StudentName    = "Marija"
+	StudentSurname = "Kovalova"
+	StudentID      = "241RWC028"
 )
 
 // Do not import "sort" or "slices" in this file. Sorting of chunks is done by
